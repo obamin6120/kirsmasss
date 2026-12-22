@@ -6,17 +6,17 @@ body {
     padding: 20;
     box-sizing: border-box;
     text-align: center;
-    cursor: image-url('cursor.png'), auto;
+    cursor: url('cursor.png'), auto;
 }
 #tree {
     position: relative;
-    width: fit-content;
-    margin: 16px auto;
-}
-#tree {
-    display: block;
     width: 300px;
     max-width: 80vw;
+    margin: 16px auto;
+}
+.tree-picture {
+    display: block;
+    width: 100%;
     height: auto;
 }
 #tree.placing {
@@ -41,7 +41,7 @@ body {
 }
 button {
     background-color: rgb(0, 60, 14);
-    color: white;
+    color: rgb(113, 132, 113);
     border: none;
     padding: 10px 20px;
     cursor: pointer;
